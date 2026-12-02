@@ -4984,3 +4984,10 @@ url*http://ok351.okayvpn.com:3000/cctv1/playlist.m3u8
 url*http://ok351.okayvpn.com:3000/cctv6/playlist.m3u8
 url*http://ok351.okayvpn.com:3000/cctv5/playlist.m3u8
 url*http://ok351.okayvpn.com:3000/cctv15/playlist.m3u8
+
+# 自动测速检测失效链接 url|auto_bad
+url*http://1.94.31.214/php/py/k-web/ku9/py/socks5.py?ip=111.43.114.137:1080&u=http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226480/index.m3u8
+url*http://tvpull.dxhmt.cn:9081/tv/11425-1.m3u8
+url*http://tvbox6.icu/tv/migu.php?id=hnws
+url*http://cfss.cc/ds/bfgd.php?id=104&Cf.m3u8
+url*http://live.aishang.ctlcdn.com/00000110240041_1/playlist.m3u8?CONTENTID=00000110240041_1&AUTHINFO=FABqh274XDn8fkurD5614t%2B1RvYajgx%2Ba3PxUJe1SMO4OjrtFitM6ZQbSJEFffaD35hOAhZdTXOrK0W8QvBRom%2BXaXZYzB%2FQfYjeYzGgKhP%2Fdo%2BXpr4quVxlkA%2BubKvbU1XwJFRgrbX%2BnTs60JauQUrav8kLj%2FPH8LxkDFpzvkq75UfeY%2FVNDZygRZLw4j%2BXtwhj%2FIuXf1hJAU0X%2BheT7g%3D%3D&USERTOKEN=eHKuwve%2F35NVIR5qsO5XsuB0O2BhR0KR
