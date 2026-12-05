@@ -5000,3 +5000,7 @@ url*http://gslbserv.itv.cmvideo.cn:80/1000000004000018653/1.m3u8?channel-id=yste
 url*http://gslbserv.itv.cmvideo.cn:80/1000000001000009082/1.m3u8?channel-id=ystenlive&Contentid=1000000001000009082&livemode=1&stbId=toShengfen&/PLTV/&mode=0&yw=&
 url*http://gslbserv.itv.cmvideo.cn:80/1000000003000012426/1.m3u8?channel-id=ystenlive&Contentid=1000000003000012426&livemode=1&stbId=toShengfen&/PLTV/&mode=0&yw=&
 url*http://14.204.32.194:6410/00000003/2/H_HLJWS?virtualDomain=00000003.live_hls.zte.com
+
+# 自动测速检测失效链接 url|auto_bad
+url*http://114.228.118.207:7788/644368714
+url*http://114.228.118.207:7788/631780421
