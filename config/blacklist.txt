@@ -5016,3 +5016,16 @@ url*http://116.52.173.148:1234/956923145
 url*http://114.228.118.207:7788/956923145
 url*http://114.228.118.207:7788/608807420
 url*http://114.228.118.207:7788/624878271
+
+# 自动测速检测失效链接 url|auto_bad
+url*http://111.225.95.13:8800/hls/39/index.m3u8
+url*http://o11.163189.xyz/stream/tvb/mzt/
+url*http://go.bkpcp.top/mg/hinws
+url*http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&amp;protocol=http&amp;accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&amp;playtoken=ABCDEFGH&amp;programid=4200000104
+url*http://go.bkpcp.top/mg/hnws
+url*http://58.57.40.22:9901/tsfile/live/1038_1.m3u8
+url*http://gslbserv.itv.cmvideo.cn:80/7304224304099543804/1.m3u8?channel-id=ystenlive&Contentid=7304224304099543804&livemode=1&stbId=toShengfen&/PLTV/&mode=0&yw=&
+url*http://gslbserv.itv.cmvideo.cn:80/1000000002000027730/1.m3u8?channel-id=ystenlive&Contentid=1000000002000027730&livemode=1&stbId=toShengfen&/PLTV/&mode=0&yw=&
+url*http://14.204.32.194:6410/00000003/2/H_JLWS?virtualDomain=00000003.live_hls.zte.com
+url*http://gslbserv.itv.cmvideo.cn:80/1000000002000023773/1.m3u8?channel-id=ystenlive&Contentid=1000000002000023773&livemode=1&stbId=toShengfen&/PLTV/&mode=0&yw=&
+url*http://php.jdshipin.com/TVOD/hljyd.php?id=3221226480
